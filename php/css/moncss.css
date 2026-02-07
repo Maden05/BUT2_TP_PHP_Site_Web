@@ -1,0 +1,228 @@
+.noir{
+    width: 20px;
+    background-color: black;
+}
+
+.blanc{
+    width: 20px;
+    background-color: white;
+}
+
+.damier{
+    border: 1px solid black;
+    border-collapse: collapse;
+    height: 200px;
+}
+
+main{
+    display: flex;
+    flex-direction: row;
+    /*height: 500px;*/
+}
+
+nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: cornsilk;
+    margin-bottom: 1.2em;
+}
+
+
+nav li{
+    display: inline-block;
+    padding-left: 1.2em;
+}
+
+.menu2 li{
+    margin-right: 1rem;
+}
+
+nav a{
+    text-decoration: none;
+    color: darkred;
+}
+
+h1{
+    color: darkred;
+}
+
+hr{
+    color: darkred;
+}
+
+h2{
+    color: firebrick;
+}
+
+.formdamier{
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+    margin-left: 100px;
+    background-color: cornsilk;
+    padding: 1.2em;
+    border-radius: 1.1em;
+}
+
+.formdamier input{
+    margin-bottom: 1.1em;
+
+}
+
+.formdamier input[type=number]{
+    height: 1.8em;
+}
+
+.formdamier label{
+    color: darkred;
+}
+
+button{
+    height: 1.8em;
+    color: cornsilk;
+    background-color: darkred;
+    border: 1px solid darkred;
+    border-radius: 1em;
+}
+
+.formulaire{
+    margin-right:20px;
+}
+
+.dessin{
+    margin-left: 20px;
+}
+
+.notes{
+    border-style :none;
+    border-collapse: collapse;
+}
+
+.notes th{
+    background-color: cornsilk;
+    color: black;
+    border-style: none;
+}
+
+.notes tr:nth-child(odd){
+    height: 2em;
+    background-color: #f8d8d8;
+    color: black;
+}
+
+.notes tr:nth-child(even){
+    height:2em;
+}
+
+.notes td{
+    padding: 10px;
+}
+
+.formstats{
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+    margin-left: 100px;
+    background-color: cornsilk;
+    padding: 1.2em;
+    border-radius: 1.1em;
+}
+
+.formstats select{
+    height: 2rem;
+    background-color: firebrick;
+    color: cornsilk;
+    border-radius: 8px;
+
+}
+
+.intro{
+    width: 300px;
+}
+
+.datastats{
+    border: 1px solid firebrick;
+    border-collapse: collapse;
+}
+
+.datastats td,th{
+    border: 1px solid firebrick;
+    border-collapse: collapse;
+    padding: 8px;
+}
+
+.formfiltre{
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+    margin-left: 100px;
+    background-color: cornsilk;
+    padding: 1.2em;
+    border-radius: 1.1em;
+}
+.formfiltre select{
+    height: 2rem;
+    background-color: firebrick;
+    color: cornsilk;
+    border-radius: 8px;
+    padding-bottom: 1.5em;
+}
+
+.formfiltre input{
+    padding-bottom: 1.5em;
+}
+
+.resultat{
+    margin-left: 100px;
+}
+.formlogin{
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+    margin-left: 100px;
+    background-color: cornsilk;
+    padding: 1.2em;
+    border-radius: 1.1em;
+}
+
+.formlogin input{
+    margin-bottom: 1.1em;
+    height: 1.8em;
+    border-style: none;
+    border-bottom: 1px solid firebrick;
+
+}
+
+.fieldset{
+    background-color: cornsilk;
+    border: 1px solid cornsilk;
+    border-radius: 1.1em;
+}
+.legend{
+    color: firebrick;
+}
+
+.formlogin label{
+    color: darkred;
+}
+
+.perror{
+    color: firebrick;
+}
+
+.auth{
+    font-size: smaller;
+}
+
+.alea table{
+    width: 200px;
+}
+.alea td{
+        text-align: center;
+        height: 30px;
+        border: 1px solid firebrick;
+        border-radius: 8px;
+        color: firebrick;
+        font-weight: bold;
+    }
